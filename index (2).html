@@ -1,1 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Desserts By Kesh 🍰</title>
+    <link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Old Standard TT', serif;
+        }
+        body {
+            line-height: 1.6;
+            color: #333;
+            background-color: #fff8f0;
+        }
+        header {
+            background-image: url('https://drive.google.com/uc?export=view&id=1NsmyYJFBM7-i6sZBMY0xwpaEcuYF_3dN');
+            background-size: cover;
+            background-position: center;
+            height: 500px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+            text-align: center;
+        }
+        header h1 {
+            font-size: 3em;
+        }
+        nav {
+            background: #ffcccb;
+            padding: 15px 0;
+            text-align: center;
+        }
+        nav a {
+            color: #333;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        section {
+            padding: 50px 20px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #a83232;
+        }
+        .menu-item, .testimonial, .gallery-item {
+            margin-bottom: 20px;
+        }
+        .menu-category {
+            margin-top: 30px;
+        }
+        .menu-category h3 {
+            color: #e57373;
+            margin-bottom: 10px;
+        }
+        .menu-category ul {
+            list-style-type: none;
+        }
+        .menu-category li {
+            margin-bottom: 5px;
+        }
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+        }
+        .gallery-item img {
+            width: 250px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 15px;
+        }
+        .testimonials {
+            background: #ffe6e6;
+            padding: 30px;
+            border-radius: 10px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #f8f0e3;
+        }
+        .social-links a {
+            margin: 0 10px;
+            color: #a83232;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        /* Modal styling */
+        .modal {
+            display: none; 
+            position: fixed; 
+            z-index: 1000; 
+            left: 0;
+            top: 0;
+            width: 100%; 
+            height: 100%; 
+            overflow: auto; 
+            background-color: rgba(0,0,0,0.5); 
+        }
+        .modal-content {
+            background-color: #fff;
+            margin: 10% auto; 
+            padding: 20px;
+            border: 1px solid #888;
+            width: 80%; 
+            border-radius: 10px;
+        }
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+        }
+        .close:hover, .close:focus {
+            color: black;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Mini Desserts By Kesh 🍰</h1>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>I take pride in creating decadent desserts that bring sweetness to your special events. As a small business owner, I pour passion into every order and support fellow local businesses, encouraging other women to step into entrepreneurship. Each dessert I create reflects my love for baking and my commitment to making your occasion unforgettable.</p>
+    </section>
+
+    <section id="menu">
+        <h2>Menu & Pricing</h2>
+
+        <div class="menu-category">
+            <h3>Cheesecakes</h3>
+            <ul>
+                <li>Cheesecakes - R17 Each</li>
+                <li>Decadent Cheesecakes - R18.50 Each</li>
+                <li>Flavors: Strawberry, Granadilla, Cinnabon, Tiramisu, Lemon, Chocolate, Cookies and Cream, Blueberry, Lemon and Lime, Pineapple and Coconut</li>
+            </ul>
+        </div>
+
+        <div class="menu-category">
+            <h3>Decadent Cheesecakes</h3>
+            <ul>
+                <li>Rainbow, Vanilla Sponge, Red Velvet, Chocolate, Black Forest</li>
+            </ul>
+        </div>
+
+        <div class="menu-category">
+            <h3>Caramel Treats</h3>
+            <ul>
+                <li>Peppermint Tart, Caramel Crunchie, Oreo Caramel, Caramel Pecan, Caramel PS, Caramel Chocolate</li>
+            </ul>
+        </div>
+
+        <div class="menu-category">
+            <h3>Mousse</h3>
+            <ul>
+                <li>Cadbury, Milky Bar, Mint Aero, Peppermint, Turkish Delight, Kit Kat, Crunchie, Oreo</li>
+                <li>Decadent Mousse: Ferrero, Lindt, Kinder</li>
+            </ul>
+        </div>
+
+        <div class="menu-category">
+            <h3>Other Treats</h3>
+            <ul>
+                <li>Gulam Jamun Cheesecake - R25 Each</li>
+                <li>Coconut Ice Cheesecake - R20 Each</li>
+                <li>Milk Tart - R15 Each</li>
+                <li>Trifle (Vanilla, Chocolate, Red Velvet) - R16.50 Each</li>
+                <li>Malva Pudding - R15 Each</li>
+                <li>Chocolate Brownies - R170 Dozen</li>
+                <li>Millionaires Shortbread - R150 Dozen</li>
+                <li>Scones - R120 Dozen</li>
+                <li>Lamingtons (Pink, Brown) - R95 Dozen</li>
+                <li>Mini Cupcakes - R80 Dozen</li>
+                <li>Vanilla & Chocolate Squares - R100 Dozen</li>
+            </ul>
+        </div>
+
+        <div class="menu-category">
+            <h3>Dessert Boxes</h3>
+            <ul>
+                <li>Mixed Box - R360 (Peppermint, Oreo Caramel, Cadbury Mousse, Granadilla Cheesecake)</li>
+                <li>Cheesecake Box - R330 (Strawberry or Lemon, Cookies and Cream, Granadilla, Tiramisu or Vanilla Sponge)</li>
+                <li>Mousse Box - R300 (Kit Kat, Milky Bar, Cadbury, Mint Oreo or Turkish Delight)</li>
+                <li>Biscuits Barrel: Pecan - R300, Shortbread - R220, Coconut - R250, Melting Moment - R250, Romany Creams - R300, Chocolate Chip - R280</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <h2>Gallery</h2>
+        <div class="gallery">
+            <!-- Add image links here -->
+            <div class="gallery-item">
+                <img src="https://via.placeholder.com/250?text=Dessert+1" alt="Dessert 1">
+            </div>
+            <div class="gallery-item">
+                <img src="https://via.placeholder.com/250?text=Dessert+2" alt="Dessert 2">
+            </div>
+            <div class="gallery-item">
+                <img src="https://via.placeholder.com/250?text=Dessert+3" alt="Dessert 3">
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials">
+        <h2>Testimonials</h2>
+        <div class="testimonials">
+            <div class="testimonial">
+                <p><strong>Roshnee:</strong> Thank you Desserts and Unique bouquets for choosing me as the winner. The brownies are absolutely delicious😋. Keshnie Govender I pray that the abundant favor and grace of the Lord Jesus always rest upon your business and your life always🙏God bless you for your kindness ❤❤❤</p>
+            </div>
+            <div class="testimonial">
+                <p><strong>Samantha Subramoney:</strong> I loved it best bday cake ever.. n delicious as always ❤</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>WhatsApp: <a href="https://wa.me/27605261753">+27 60 526 1753</a></p>
+        <p>Physical Address: Online</p>
+        <div class="social-links">
+            <a href="https://www.facebook.com/share/1Aee1aunWg/" target="_blank">Facebook</a>
+        </div>
+        <button onclick="openModal('legalModal')">Legal Info</button>
+    </section>
+
+    <footer>
+        <p>© 2025 Mini Desserts By Kesh. All rights reserved.</p>
+    </footer>
+
+    <!-- Modal -->
+    <div id="legalModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('legalModal')">&times;</span>
+            <p>All products are homemade. Prices may change without prior notice. Delivery options depend on availability.</p>
+        </div>
+    </div>
+
+    <script>
+        function openModal(id) {
+            document.getElementById(id).style.display = "block";
+        }
+        function closeModal(id) {
+            document.getElementById(id).style.display = "none";
+        }
+        window.onclick = function(event) {
+            var modal = document.getElementById('legalModal');
+            if (event.target == modal) {
+                modal.style.display = "none";
+            }
+        }
+    </script>
+</body>
+</html>
+
 
